@@ -22,3 +22,17 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+
+CRUD
+
+GET index (list all restaurants)
+GET show (see one restaurant)
+
+GET new (see the form to create a new restaurant)
+POST create (actually creates the restaurant)
+
+GET edit
+PATCH/PUT update
+
+DELETE destroy
